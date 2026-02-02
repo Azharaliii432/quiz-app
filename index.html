@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz-App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <b class="score">Score <span id="score">0</span></b>
+        <div class="quiz-header">
+        <h1>Quiz App</h1>
+        <br><br><br>
+        <b id="question"></b>
+        <br>
+        <br>
+        <button id="a" class="option-btn" onclick="selectedOption('a')"></button>
+        <br><br>
+        <button id="b" class="option-btn" onclick="selectedOption('b')"></button>
+        <br><br>
+        <button id="c" class="option-btn" onclick="selectedOption('c')"></button>
+        <br><br>
+        <button id="d" class="option-btn" onclick="selectedOption('d')"></button>
+        <br><br>
+        </div>
+        <button id="submit" class="next-btn" onclick="next()">Next</button>
+        <button id="restart" class = "next-btn" onclick="restartFunc()">Restart</button>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
